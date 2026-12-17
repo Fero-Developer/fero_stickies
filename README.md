@@ -45,6 +45,12 @@ All notes and imported images are stored locally on your machine using `path_pro
 ## Contributing
 Contributions, bug reports, and pull requests are welcome. If you modify and redistribute this project, please keep your changes open-source under **GPL-3.0** and clearly state what you changed.
 
+## Author & Links
+- **Website:** [ferodeveloper.com](https://ferodeveloper.com)
+- **GitHub:** [Fero-Developer](https://github.com/Fero-Developer/)
+- **Instagram:** [@ferodeveloper](https://www.instagram.com/ferodeveloper)
+- **LinkedIn:** [fero-developer](https://www.linkedin.com/in/fero-developer)
+
 ## License & Name Notice
 Copyright © 2026 **ferodeveloper**.
 
