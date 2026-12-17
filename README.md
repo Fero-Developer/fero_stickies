@@ -3,7 +3,7 @@
 A lightweight, open-source, **offline-first** desktop Sticky Notes app inspired by Microsoft Sticky Notes — built with Flutter, **no sign-in, no cloud account, and no tracking**.
 
 ## Features
-- **Floating sticky note windows** with rounded corners and frameless drag headers
+- **Floating sticky note** with rounded corners and frameless drag headers
 - **Auto-hiding UI:** the top header and bottom formatting toolbar hide automatically when a note loses focus
 - **Always-on-top pin toggle** placed right in the note header (before `+`)
 - **Rich text formatting:** Bold, Italic, Underline, Strikethrough, and Bullet Lists
