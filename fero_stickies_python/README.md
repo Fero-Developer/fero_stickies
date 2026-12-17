@@ -156,6 +156,13 @@ fero_stickies_python/
 - Inspired by Microsoft Sticky Notes & the original Flutter version
 - Icons from Qt's standard icon set
 
+## 🌐 Author & Links
+
+- **Website:** [ferodeveloper.com](https://ferodeveloper.com)
+- **GitHub:** [Fero-Developer](https://github.com/Fero-Developer/)
+- **Instagram:** [@ferodeveloper](https://www.instagram.com/ferodeveloper)
+- **LinkedIn:** [fero-developer](https://www.linkedin.com/in/fero-developer)
+
 ## 📄 License
 
 **GNU General Public License v3.0 (GPL-3.0)**
