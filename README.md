@@ -22,7 +22,7 @@ Available in three desktop implementations sharing the same local SQLite schema 
 - **100% local storage:** SQLite (WAL mode) + Quill Delta JSON + managed local `images/` folder
 
 ## Repository Structure
-- **Flutter Desktop App** (root directory) — Cross-platform desktop app (Windows, Linux, macOS) built with Flutter, Riverpod, SQLite (FFI), and `flutter_quill`.
+- **Flutter Desktop App** ([`fero_stickies_flutter/`](fero_stickies_flutter/README.md)) — Cross-platform desktop app (Windows, Linux, macOS) built with Flutter, Riverpod, SQLite (FFI), and `flutter_quill`.
 - **Rust Desktop App** ([`fero_stickies_rust/`](fero_stickies_rust/README.md)) — Lightweight, low-RAM cross-platform app (Windows, macOS, Linux) built with `eframe`/`egui` and bundled `rusqlite` (~94 MB total in single-process deferred-viewport mode).
 - **Python Desktop App** ([`fero_stickies_python/`](fero_stickies_python/README.md)) — Lightweight single-file alternative built with PySide6 (Qt for Python).
 
