@@ -1,0 +1,25 @@
+[package]
+name = "fero_stickies_rust"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight, low-RAM, offline-first Sticky Notes clone built with Rust + egui + SQLite."
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }
+egui = "0.29"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+uuid = { version = "1.10", features = ["v4"] }
+chrono = "0.4"
+directories = "5.0"
+rfd = "0.15"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp"] }
+dark-light = "1.1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
