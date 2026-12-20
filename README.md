@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" alt="Fero Stickies logo" width="96" />
+</p>
+
 # Fero Stickies
 
 A lightweight, open-source, **offline-first** desktop Sticky Notes app inspired by Microsoft Sticky Notes — **no sign-in, no cloud account, and no tracking**.
